@@ -35,11 +35,11 @@ public class Rubrica
         if (rubrica.ContainsKey(nomeCognome))
         {
             rubrica.Remove(nomeCognome);
-            Console.WriteLine("Contatto eliminato.");
+            Console.WriteLine("Contatto ELIMINATO.");
         }
         else
         {
-            Console.WriteLine("Contatto non trovato.");
+            Console.WriteLine("Contatto NON trovato.");
         }
     }
 
@@ -47,7 +47,7 @@ public class Rubrica
     {
         if (!rubrica.TryGetValue(nomeCognome, out Contatto contatto))
         {
-            Console.WriteLine("Contatto non trovato.");
+            Console.WriteLine("Contatto NON trovato.");
             return;
         }
         Console.WriteLine("Cosa vuoi modificare?\n1.Telefono\n2.Email\n3.Data Compleanno");
@@ -67,7 +67,7 @@ public class Rubrica
                 contatto.DataCompleanno = DateTime.Parse(Console.ReadLine());
                 break;
             default:
-                Console.WriteLine("Scelta non valida.");
+                Console.WriteLine("Scelta NON valida.");
                 break;
         }
     }
@@ -76,11 +76,11 @@ public class Rubrica
     {
         if (rubrica.TryGetValue(nomeCognome, out Contatto contatto))
         {
-            Console.WriteLine($"Nome: {nomeCognome}, Tel: {contatto.Telefono}, Email: {contatto.Email}, Compleanno: {contatto.DataCompleanno.ToShortDateString()}");
+            Console.WriteLine($"Nome: {nomeCognome}, Tel: {contatto.Telefono}, Email: {contatto.Email}, Compleanno: {contatto.DataCompleanno.ToString("dd/MM/yyyy")}");
         }
         else
         {
-            Console.WriteLine("Contatto non trovato.");
+            Console.WriteLine("Contatto NON trovato.");
         }
     }
 }

@@ -15,7 +15,17 @@ public class Contatto
     public string Telefono
     {
         get { return telefono; }
-        set { telefono = value; }
+        set {
+            if (value.Length >= 10 && value.Length <= 13) //si può inserire numero con o senza prefisso
+            {
+                telefono = value;
+            }
+            else
+            {
+                Console.WriteLine("Errore nell'inserimento del numero di telefono.");
+                return;
+            }
+        }
     }
 
     public string Email

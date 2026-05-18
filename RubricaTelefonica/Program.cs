@@ -33,7 +33,7 @@ class Program
                     Console.WriteLine("Data compleanno (yyyy-MM-dd):");
                     DateTime data = DateTime.Parse(Console.ReadLine());
                     rubrica.AggiungiContatto(nome, new Contatto(tel, email, data));
-                    Console.WriteLine("Contatto aggiunto!");
+                    Console.WriteLine("CONTATTO AGGIUNTO");
                     break;
                 case 2:
                     Console.WriteLine("Nome e cognome da eliminare:");
